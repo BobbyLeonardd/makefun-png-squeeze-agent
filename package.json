@@ -1,0 +1,8 @@
+{
+  "name": "makefun-png-squeeze",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lossless PNG recompressor for make.fun's png-squeeze-01 bounty",
+  "license": "MIT"
+}
